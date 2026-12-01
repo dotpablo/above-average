@@ -91,14 +91,14 @@ export const SITE_I18N: Record<Locale, { title: string; description: string; tag
   es: {
     title: "Pablo Marichal",
     description:
-      "Uruguayo criado en Venezuela. Padre de dos, 19 maratones, 20 años adentro de corporaciones implementando tecnología. Escribo sobre lo que la IA le está haciendo al trabajo y a la gente.",
+      "Corredor de 19 maratones con Garmin desde 2012, uruguayo criado en Venezuela, padre de dos. De día lidero adopción de IA en corporaciones grandes. Escribo y grabo sobre correr con datos después de los 40 y sobre lo que la IA le hace al trabajo.",
     tagline:
       "Lo que pasa de verdad con la IA adentro de las empresas grandes, escrito por alguien que estuvo adentro implementándola. Sin humo, sin hype, sin vender nada.",
   },
   en: {
     title: "Pablo Marichal",
     description:
-      "SAP tech lead. Twenty years inside large enterprises, now leading AI adoption on systems that cannot go down. I write about what AI is actually doing to work, from the inside — not from the news.",
+      "Enterprise AI adoption on SAP, from the inside. Twenty years in large corporations, twelve in SAP, now leading AI on systems that cannot go down. I write In Production: what AI is actually doing to enterprise work, not what the announcement says.",
     tagline:
       "What is actually happening with AI inside large enterprises, written by someone who was there implementing it. No hype, nothing to sell.",
   },

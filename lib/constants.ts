@@ -5,13 +5,12 @@ export const SITE = {
   url: "https://pablomarichal.com",
   title: "Pablo Marichal",
   description:
-    "Uruguayo criado en Venezuela. Padre de dos, 19 maratones, 20 años adentro de corporaciones implementando tecnología. Escribo sobre lo que la IA le está haciendo al trabajo y a la gente.",
+    "Corredor de 19 maratones con Garmin desde 2012, uruguayo criado en Venezuela, padre de dos. De día lidero adopción de IA en corporaciones grandes. Escribo y grabo sobre correr con datos después de los 40 y sobre lo que la IA le hace al trabajo.",
   author: "Pablo Marichal",
   social: {
     linkedin: "https://www.linkedin.com/in/pablomarichal/",
     youtube: "https://www.youtube.com/channel/UCdN9d7T7HZ6Pqmf0nGn8Ngg",
     instagram: "https://www.instagram.com/pablomarichal_",
-    kofi: "https://ko-fi.com/D6B42AVYDK",
     instagramCooking: "https://www.instagram.com/pablo_cocinando/",
     tiktok: "https://www.tiktok.com/@pablomarichal_",
     threads: "https://www.threads.net/@pablomarichal_",

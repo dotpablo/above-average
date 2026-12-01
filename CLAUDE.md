@@ -32,7 +32,6 @@ no se deduce leyendo el código: convenciones, contratos y trampas conocidas.
 ```bash
 npm run dev            # desarrollo
 npm run build          # build de producción (falla si un MDX tiene frontmatter roto)
-npm run lint
 python3 .claude/skills/publicar-articulo/validar.py   # consistencia de los índices
 python3 bin/bitacora-backfill.py --resumen            # sesiones registradas en la bitácora
 ```

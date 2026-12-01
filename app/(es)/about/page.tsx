@@ -44,7 +44,7 @@ export default function AboutPage() {
             Salir de Venezuela en enero de 2018 no fue una emigración más. Era escapar del desastre: el país era un caos.
           </p>
           <p className="text-base leading-relaxed text-neutral-400 tracking-[-0.01em]">
-            Quien me despidió fue mi esposa. Nos volvimos a encontrar dos o tres meses después, cuando ya me había instalado acá. Llegué a casa de mi hermana, viví ahí un mes y después me fui a alquilar algo cerca de mi trabajo, que arranqué casi ganando como un junior. Lo agarré porque era lo mío, SAP, y ahí pude empezar a proyectarme nuevamente.
+            Me vine primero; mi esposa se quedó y nos volvimos a encontrar dos o tres meses después, cuando ya me había instalado acá. Llegué a casa de mi hermana, viví ahí un mes y después me fui a alquilar algo cerca de mi trabajo, que arranqué casi ganando como un junior. Lo agarré porque era lo mío, SAP, y ahí pude empezar a proyectarme nuevamente.
           </p>
           <p className="text-base leading-relaxed text-neutral-400 tracking-[-0.01em]">
             Trámites, no muchos: al ser uruguayo se me hizo muy fácil todo. Pero era borrón y cuenta nueva. Haberme despedido de una vida, regalado casi todas las cosas porque venderlas era casi ridículo. Casa, auto, mis libros.
@@ -62,7 +62,7 @@ export default function AboutPage() {
         <section className="space-y-4">
           <h2 className="font-serif text-2xl text-white">El trabajo</h2>
           <p className="text-base leading-relaxed text-neutral-400 tracking-[-0.01em]">
-            Hace más de 20 años que trabajo en tecnología enterprise, los últimos como tech lead en corporaciones grandes. Lidero adopción de IA en equipos que mueven procesos críticos y presento en inglés frente a comités ejecutivos. Todo lo que escribo sale de ahí adentro, no de leer noticias.
+            Hace más de 20 años que trabajo en tecnología enterprise, doce de ellos en SAP (S/4HANA, ABAP, BTP), los últimos como tech lead en corporaciones grandes. Lidero adopción de IA en equipos que mueven procesos críticos y presento en inglés frente a comités ejecutivos. Todo lo que escribo sale de ahí adentro, no de leer noticias.
           </p>
         </section>
       </FadeIn>

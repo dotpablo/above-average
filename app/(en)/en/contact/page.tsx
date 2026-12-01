@@ -44,7 +44,7 @@ export default function ContactEn() {
         </FadeIn>
         <FadeIn delay={0.2}>
           <p className="text-lg leading-relaxed text-neutral-400 tracking-[-0.01em]">
-            I write every week about what AI is doing to work inside corporations.
+            I write In Production, about what AI is actually doing to work inside large corporations.
             Sometimes that leads to talking about it somewhere else: a stage, a
             microphone, a page.
           </p>

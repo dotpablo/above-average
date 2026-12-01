@@ -53,7 +53,7 @@ export default function ConversemosPage() {
         </FadeIn>
         <FadeIn delay={0.2}>
           <p className="text-lg text-neutral-400 leading-relaxed tracking-[-0.01em]">
-            Escribo todas las semanas sobre lo que la IA le está haciendo al trabajo
+            Escribo sobre lo que la IA le está haciendo al trabajo
             adentro de las corporaciones. A veces eso da pie a hablarlo en otro lado:
             un escenario, un micrófono, una página.
           </p>

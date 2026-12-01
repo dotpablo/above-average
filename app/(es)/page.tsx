@@ -65,11 +65,11 @@ export default function Home() {
   const allPosts = getAllPosts();
   const recentPosts = allPosts.slice(0, 3);
   const stats = [
+    { value: "19", label: "maratones" },
+    { value: "14", label: "años con Garmin" },
     { value: "20+", label: "años en Tech" },
     { value: "12+", label: "años SAP" },
     { value: `${allPosts.length}`, label: "artículos" },
-    { value: "19", label: "maratones" },
-    { value: "10+", label: "años escribiendo" },
   ];
 
   return (
@@ -84,26 +84,27 @@ export default function Home() {
       <section className="space-y-8">
         <div className="grid items-start gap-8 sm:grid-cols-[1fr_200px] lg:grid-cols-[1fr_260px] lg:gap-12">
           <div className="space-y-6">
-            <p className="text-xs font-medium uppercase tracking-widest text-neutral-400">Trabajo, ideas y vida cotidiana</p>
+            <p className="text-xs font-medium uppercase tracking-widest text-neutral-400">Correr, medir y rehacerse</p>
             <h1 className="text-balance font-serif text-5xl leading-[1.04] tracking-tight text-white sm:text-6xl lg:text-7xl">
-              Veinte años adentro
-              <span className="block text-neutral-200">de la <span className="text-accent">máquina</span>.</span>
+              Correr bien después
+              <span className="block text-neutral-200">de los 40. Con <span className="text-accent">datos</span>.</span>
             </h1>
             <p className="max-w-xl text-lg leading-relaxed text-neutral-300">
-              Lidero adopción de IA en sistemas que no se pueden caer, en
-              corporaciones grandes. Escribo lo que pasa ahí adentro: lo que
-              funciona, lo que se rompe y lo que nunca entra en el anuncio.
+              Corro desde 2010: 19 maratones y un Garmin en la muñeca desde 2012.
+              Ahora el desafío es seguir corriendo bien sin romperme, y lo cuento
+              con mis números, no con frases de motivación.
             </p>
             <p className="max-w-xl text-base leading-relaxed text-neutral-400">
-              También cuento lo que pasa fuera del trabajo: correr, emigrar,
-              ser padre y cocinar. En los videos aparece esa parte de mí.
+              De día lidero adopción de IA en corporaciones grandes, y sobre eso
+              escribo In Production. En el medio: emigrar, criar dos hijos y
+              cocinar.
             </p>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-3 pt-1 text-sm">
               <Link
-                href="/videos"
+                href="/recursos/garmin"
                 className="rounded-full bg-accent px-5 py-2.5 font-medium text-neutral-950 transition-colors hover:bg-white"
               >
-                Mirá los videos &rarr;
+                Guías gratis de Garmin &rarr;
               </Link>
               <Link
                 href="/about"

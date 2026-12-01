@@ -47,17 +47,17 @@ const entryPoints = [
     external: false,
   },
   {
-    title: "Videos",
-    desc: "Running past forty, coming back from injury, emigrating and raising kids. Short pieces, in my own voice.",
-    cta: "See the selection",
-    href: "/en/videos",
-    external: false,
-  },
-  {
     title: "Talks and podcasts",
     desc: "Conferences where I spoke and conversations I was invited to. And how to invite me to yours.",
     cta: "Watch and listen",
     href: "/en/talks",
+    external: false,
+  },
+  {
+    title: "Outside work",
+    desc: "Nineteen marathons, emigrating twice and raising two kids. Where I come from and why I write.",
+    cta: "Read my story",
+    href: "/en/about",
     external: false,
   },
 ];
@@ -84,7 +84,7 @@ export default function HomeEn() {
           <div className="grid items-start gap-8 sm:grid-cols-[1fr_200px] lg:grid-cols-[1fr_260px] lg:gap-12">
             <div className="space-y-6">
               <p className="text-sm text-neutral-400">
-                Pablo Marichal · Work, ideas and everyday life
+                Pablo Marichal · Enterprise AI adoption, from the inside
               </p>
               <h1 className="text-balance font-serif text-4xl leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl">
                 Twenty years inside
@@ -96,15 +96,22 @@ export default function HomeEn() {
                 what breaks, and what never makes it into the announcement.
               </p>
               <p className="max-w-xl text-base leading-relaxed text-neutral-400">
-                I also write about what happens outside work: running, emigrating,
-                raising kids and cooking. The videos are where that side shows up.
+                Twelve years in SAP (S/4HANA, ABAP, BTP) and the last stretch
+                deciding where AI goes into the core, where it stays out, and how
+                it gets governed once it is in production.
               </p>
-              <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm">
-                <Link href="/en/videos" className="text-accent underline underline-offset-4">
-                  Watch the videos &rarr;
+              <div className="flex flex-wrap items-center gap-x-6 gap-y-3 pt-1 text-sm">
+                <Link
+                  href="/en/blog"
+                  className="rounded-full bg-accent px-5 py-2.5 font-medium text-neutral-950 transition-colors hover:bg-white"
+                >
+                  Read In Production &rarr;
                 </Link>
-                <Link href="/en/about" className="text-neutral-300 underline underline-offset-4">
+                <Link href="/en/about" className="text-neutral-300 underline decoration-neutral-600 underline-offset-4 transition-colors hover:text-white hover:decoration-accent">
                   My story &rarr;
+                </Link>
+                <Link href="/en/contact" className="text-neutral-300 underline decoration-neutral-600 underline-offset-4 transition-colors hover:text-white hover:decoration-accent">
+                  Get in touch &rarr;
                 </Link>
               </div>
             </div>

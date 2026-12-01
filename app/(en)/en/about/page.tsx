@@ -43,7 +43,7 @@ export default function AboutEn() {
             Leaving Venezuela in January 2018 was not just another emigration. It was getting out of a disaster: the country was chaos.
           </p>
           <p className="text-base leading-relaxed text-neutral-400 tracking-[-0.01em]">
-            My wife was the one who saw me off. We met again two or three months later, once I had settled here. I landed at my sister&apos;s place, lived there for a month, then rented something near my job — which I started earning roughly what a junior earns. I took it because it was my field, SAP, and from there I could start building again.
+            I went first; my wife stayed behind, and we met again two or three months later, once I had settled here. I landed at my sister&apos;s place, lived there for a month, then rented something near my job — which I started earning roughly what a junior earns. I took it because it was my field, SAP, and from there I could start building again.
           </p>
           <p className="text-base leading-relaxed text-neutral-400 tracking-[-0.01em]">
             Paperwork was not the problem: being Uruguayan made all of that easy. But it was a clean slate. Saying goodbye to a life, giving away almost everything because selling it was close to pointless. The house, the car, my books.
@@ -61,7 +61,7 @@ export default function AboutEn() {
         <section className="space-y-4">
           <h2 className="font-serif text-2xl text-white">The work</h2>
           <p className="text-base leading-relaxed text-neutral-400 tracking-[-0.01em]">
-            I have worked in enterprise technology for over twenty years, the last stretch as a tech lead in large corporations. I lead AI adoption in teams that run critical processes, and I present in English to executive committees. Everything I write comes out of that, not out of reading the news.
+            I have worked in enterprise technology for over twenty years, twelve of them in SAP (S/4HANA, ABAP, BTP), the last stretch as a tech lead in large corporations. I lead AI adoption in teams that run critical processes, and I present in English to executive committees. Everything I write comes out of that, not out of reading the news.
           </p>
         </section>
       </FadeIn>
