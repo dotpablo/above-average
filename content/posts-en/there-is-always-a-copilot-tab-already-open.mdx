@@ -1,0 +1,58 @@
+---
+title: "There is always a Copilot tab already open"
+date: "2026-11-24"
+description: "Sixty percent of SAP shops already solved their AI strategy. They did it by pasting data into Copilot."
+source: "linkedin"
+category: "Enterprise & AI Survival"
+originalSlug: "siempre-hay-una-pestana-de-copilot-abierta"
+---
+
+Sixty percent of SAP shops already solved their AI strategy. They did it by pasting data into Copilot.
+
+That number comes from a survey Precisely ran with ASUG. Worth saying up front that Precisely paid for it, wrote it, and sells data quality tooling, and that the survey closed back in April. Take it as directional.
+
+> Microsoft Copilot: 60%. SAP Joule: 26%. Even ChatGPT beats Joule, at 27%.
+
+Nobody in IT approved that. There were no security reviews, no proofs of concept, and no steering committees. Copilot was already sitting in the Office license, someone had a spreadsheet they didn't feel like reading, and that was the whole strategy.
+
+## Three layers of authorization and nobody home
+
+Under the hood, SAP's architecture is actually good. An Agent Gateway, agent identities in Cloud Identity Services, and three layers of authorization where an agent's permissions are the intersection of its scope and the user's, never the union. From a security standpoint it's solid work.
+
+The catch is that only 3% of companies have automated AI processes running end to end.
+
+So we are building a fortress for agents that barely exist in production, and the AI that is actually in use looks nothing like that.
+
+## The tab was already open
+
+You've seen the shape of it. Someone needs a few hundred rows turned into three bullets by end of day. The proper report takes two weeks to request and the meeting is tomorrow. There is a Copilot tab already open, because there is always a Copilot tab already open. In goes the extract, out comes the summary, into the deck, and the deck goes to someone who will quote one of those numbers in a steering committee next month.
+
+No gateway. No role checks. No audit logs. And nothing in that chain was unreasonable, which is the part worth sitting with. Every person made a sensible local decision, and the result is a figure circulating in your company with no lineage at all.
+
+## Why clean it when you can migrate it
+
+And it gets better. The same report shows that master data cleansing before S/4HANA migrations is dropping, and that one in seven companies isn't planning a separate cleanup at all.
+
+So they will move all their old data garbage into S/4HANA and slap AI on top of it. Anyone who keeps these systems alive knows how that goes. The AI will answer with complete confidence based on a vendor master that still says "DO NOT USE - OLD VENDOR 2", to borrow Binoy James's line from his Sunday roast, and a cost center from a company that died in 2016.
+
+## $60 million to find out what your own code does
+
+There's a detail in the same survey that makes this sharper. The top migration barrier is now handling ECC customizations, at 53%, up nine points in a year. Transferring process complexity is up eleven.
+
+SAP's answer to that isn't an SAP tool. In June they put a strategic investment into Conduct, a 35-person London startup founded by three ex-Palantir engineers, as part of a $60 million Series A co-led by Index Ventures and ICONIQ, and named them a strategic AI partner for Cloud ERP transformation. What Conduct does is read your custom code, your configuration and your dependencies, and work out what the system actually does.
+
+It's wider than a clean core exercise, which is how most people have it filed. It connects to an on-premise or RISE environment and reads live, so you can point it at a dump, a workflow, or a Signavio process and ask what is going on in there. I've spent real time in it, so discount the enthusiasm accordingly. A few weeks ago I ran the same SAP Note through Joule and through Conduct, side by side, just to see what each one handed back.
+
+Sit with what that product is. It's a machine for reconstructing knowledge that used to live in people. Somebody wrote that pricing routine, knew exactly why, and left. Sixty million dollars says that's now a big enough problem to build a company around.
+
+But notice where that stops. Conduct can reconstruct what your custom code does. It can't tell you whether the number coming out of it was ever right.
+
+Which is the thing nobody puts on a keynote slide. The most valuable person on your team isn't the one who can wire up an agent. It's the one who can look at a table and tell you which numbers are lying. You don't learn that from documentation. You learn it by fixing things in production.
+
+Two questions for your week.
+
+Do you actually know what is being pasted into a chat window at your company today? Not what the policy allows. What is actually happening.
+
+And when your next migration skips the data cleanup, because let's be honest, it probably will, who is going to remember why that number was never right?
+
+Pablo

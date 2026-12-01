@@ -1,6 +1,6 @@
 # Índice de ediciones — Above Average
 
-Newsletter de Pablo Marichal. 54 ediciones publicadas, de la más reciente a la más antigua.
+Newsletter de Pablo Marichal. 56 ediciones publicadas, de la más reciente a la más antigua.
 
 **Fuente:** `content/posts/*.mdx`
 **Criterio de inclusión:** posts en español desde el lanzamiento del newsletter (2025-10-26). Se excluyen las 3 traducciones al inglés que viven en `content/posts/`, todo `content/posts-en/` y el archivo histórico de LinkedIn/Substack anterior a esa fecha.
@@ -8,6 +8,8 @@ Newsletter de Pablo Marichal. 54 ediciones publicadas, de la más reciente a la 
 
 | Ed. | Fecha | Título | Pilar | Tesis | Slug |
 |---:|---|---|---|---|---|
+| 56 | 2026-12-01 | La nota que dudás en transportar | Enterprise & AI Survival | Concentrar riesgo en el proveedor no está mal; concentrarlo sin medirlo sí. | `la-nota-que-dudas-en-transportar` |
+| 55 | 2026-11-24 | Siempre hay una pestaña de Copilot abierta | Enterprise & AI Survival | Lo más valioso no es quien conecta un agente sino quien sabe qué números de una tabla mienten. | `siempre-hay-una-pestana-de-copilot-abierta` |
 | 54 | 2026-11-17 | Nadie te pidió que sepas eso | Enterprise & AI Survival | Lo que no se puede especificar corre sobre cosas que nadie te pidió aprender: seguí aprendiéndolas. | `nadie-te-pidio-que-sepas-eso` |
 | 53 | 2026-11-10 | Nadie aprende SAP en un fin de semana | Enterprise & AI Survival | SAP no desaparece: cambia lo que vende, mientras se cierran las rampas de entrada para el talento nuevo. | `nadie-aprende-sap-en-un-fin-de-semana` |
 | 52 | 2026-11-03 | Un 9.9 cae un martes | Enterprise & AI Survival | «El criterio no se automatiza» no es una frazada: es un perímetro que se achica. | `un-9-9-cae-un-martes` |
@@ -69,12 +71,12 @@ Newsletter de Pablo Marichal. 54 ediciones publicadas, de la más reciente a la 
 
 | Pilar | Ediciones | % |
 |---|---:|---:|
-| Enterprise & AI Survival | 35 | 65% |
-| Full Stack Human | 14 | 26% |
+| Enterprise & AI Survival | 37 | 66% |
+| Full Stack Human | 14 | 25% |
 | Builder Mindset | 4 | 7% |
 | Biological Clean Core | 1 | 2% |
 
-El pilar biológico está prácticamente sin cubrir: una sola edición en 54 (la 7). La 36 podría contarse como segunda si se reclasifica.
+El pilar biológico está prácticamente sin cubrir: una sola edición en 56 (la 7). La 36 podría contarse como segunda si se reclasifica.
 
 Nota: la tabla anterior contaba 24 en Enterprise & AI Survival; el conteo real sobre `indice-completo.json` era 23. Corregido acá.
 
@@ -95,10 +97,11 @@ Nota: la tabla anterior contaba 24 en Enterprise & AI Survival; el conteo real s
 | «El que entiende los fundamentos orquesta…» | 22, 28, 31, 32 | Estilístico — frase-firma en 4 cierres |
 | Sección «Antes de que me des la razón» con autodeclaración de no-neutralidad | 41, 42 | **Muy alto — párrafo casi textual en dos ediciones consecutivas** |
 | Quién firma / quién responde por lo que ejecuta el agente | 38, 40, 41, 44, 45, 47, 49, 50, 52 | Alto — eje en consolidación; la 52 dice que ese resto se achica |
-| El que sabe por qué está ese campo en la tabla | 42, 45, 48, 53 | Alto — la 48 le da vuelta el argumento; la 53 repite el de la 45 (sin juniors no se fabrica el contexto) |
+| El que sabe por qué está ese campo en la tabla | 42, 45, 48, 53, 55 | Alto — la 48 le da vuelta el argumento; la 53 repite el de la 45 (sin juniors no se fabrica el contexto) |
 | La fricción como filtro, no como burocracia | 44, 46, 47, 51 | Alto — las tres primeras citan la licencia de veinte dólares; la 51 pide «menos compuertas que atrapen algo real» |
 | Lo que funciona en la demo miente en producción | 32, 35, 43 | Medio-alto — la 43 es el caso propio |
 | Homero en la planta nuclear como cierre | 50, 51 | Medio — estilístico, en dos ediciones consecutivas |
+| La nota de seguridad 9.9 que entra en horas | 52, 56 | Medio — misma escena, distinto argumento |
 | Lo automatizado era lo que tenía especificación | 52, 54 | **Muy alto — mismos ejemplos (el dump, la matriz de aplicabilidad) con dos semanas de distancia** |
 
 Detalle completo en `indice-completo.json`.
@@ -137,6 +140,8 @@ Si en ese hueco hubo una edición que no está en el repo, **todos los números 
 - **Ed. 23:** el gráfico de adopción de IA se atribuye solo a «lo vi en LinkedIn».
 - **Ed. 24:** sin sección de referencias; las fuentes se reconstruyeron del cuerpo.
 - **Ed. 50:** las dos notas de SAP Connect 2026 se citan solo por título, sin medio ni link.
+- **Ed. 56:** las noticias de Der Spiegel y Bloomberg y las fechas de mantenimiento de ECC van sin titular ni link. Escrita primero en español (la primera desde la 50).
+- **Ed. 55:** la encuesta de Precisely/ASUG y la Serie A de Conduct sin título ni link; el «Sunday roast» de Binoy James sin medio ni fecha.
 - **Ed. 54:** la única fuente (Christian Klein en el Australian Financial Review, junio 2026) va sin título ni link.
 - **Ed. 51:** la entrevista a Paul Hardy se cita como «SAPinsider» sin título ni link; el CVSS 9.9 de los Patch Days y la idea de Éric Sadin, sin fuente.
 

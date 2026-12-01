@@ -11,9 +11,39 @@
       "the-death-of-the-man-hour-are-you-paid-for-your-time-or-your-token-budget"
     ],
     "nota_numeracion": "Ningún archivo trae el número de edición en el frontmatter. La numeración es secuencial por fecha desde 2025-10-26 = 1. Se corrobora con la edición del 2026-01-06, que dice 'If you have been reading me for the past 11 weeks' y cae exactamente en la posición 11.",
-    "total_ediciones": 54
+    "total_ediciones": 56
   },
   "ediciones": [
+    {
+      "edicion": 56,
+      "fecha": "2026-12-01",
+      "titulo": "La nota que dudás en transportar",
+      "slug": "la-nota-que-dudas-en-transportar",
+      "pilar": "Enterprise & AI Survival",
+      "tesis": "Concentrar riesgo en el proveedor no está mal; concentrarlo sin medirlo sí.",
+      "temas": "project granite, der spiegel, bloomberg, recorte de 10.000 puestos, notas de seguridad, cadena de suministro, rise, conduct",
+      "fuentes_clave": [
+        "Der Spiegel — tokens robados y código alterado en GitHub de SAP (Project Granite), noviembre 2026",
+        "Bloomberg — SAP prepara un recorte de al menos 10.000 puestos, noviembre 2026",
+        "Bloomberg — filtración de material confidencial de Conduct a un competidor, noviembre 2026"
+      ],
+      "enlaza_a": []
+    },
+    {
+      "edicion": 55,
+      "fecha": "2026-11-24",
+      "titulo": "Siempre hay una pestaña de Copilot abierta",
+      "slug": "siempre-hay-una-pestana-de-copilot-abierta",
+      "pilar": "Enterprise & AI Survival",
+      "tesis": "Lo más valioso no es quien conecta un agente sino quien sabe qué números de una tabla mienten.",
+      "temas": "precisely, asug, copilot, joule, agent gateway, datos maestros, conduct, migración s/4hana",
+      "fuentes_clave": [
+        "Precisely y ASUG — encuesta de adopción de IA en clientes SAP, cerrada en abril 2026",
+        "Conduct — Serie A de 60 millones de dólares liderada por Index Ventures e ICONIQ, junio 2026",
+        "Binoy James — 'Sunday roast' (sin medio ni fecha)"
+      ],
+      "enlaza_a": []
+    },
     {
       "edicion": 54,
       "fecha": "2026-11-17",
@@ -913,6 +943,14 @@
     ],
     "fuentes_incompletas": [
       {
+        "edicion": 56,
+        "detalle": "Las tres noticias (Der Spiegel y dos de Bloomberg) y las fechas de mantenimiento de ECC se citan sin titular ni link. Sin sección de referencias. Es la primera edición desde la 50 escrita primero en español; la versión en inglés es traducción."
+      },
+      {
+        "edicion": 55,
+        "detalle": "La encuesta de Precisely/ASUG y la Serie A de Conduct se citan sin título ni link; el 'Sunday roast' de Binoy James, sin medio ni fecha."
+      },
+      {
         "edicion": 54,
         "detalle": "Única fuente: la entrevista de Christian Klein al Australian Financial Review (junio 2026), citada sin título ni link. Sin sección de referencias."
       },
@@ -1127,10 +1165,11 @@
         42,
         45,
         48,
-        53
+        53,
+        55
       ],
       "nivel": "alto — la imagen se repite casi textual con tres semanas de distancia",
-      "detalle": "La 42 construye toda la edición sobre el campo que una sola persona sabe explicar. La 45 reusa la imagen ('el que sabe por qué está ese campo ahí, por qué ese proceso tiene un paso que parece de más') para definir al senior que sí sobrevive. Es continuidad deliberada, pero la formulación es casi idéntica. La 48 le da vuelta el argumento: ese conocimiento exclusivo también es una jaula. La 53 vuelve al mismo personaje como 'muro demográfico' (les quedan entre cinco y quince años) y repite el argumento de la 45: sin juniors rompiendo cosas en DEV, ese contexto no se fabrica."
+      "detalle": "La 42 construye toda la edición sobre el campo que una sola persona sabe explicar. La 45 reusa la imagen ('el que sabe por qué está ese campo ahí, por qué ese proceso tiene un paso que parece de más') para definir al senior que sí sobrevive. Es continuidad deliberada, pero la formulación es casi idéntica. La 48 le da vuelta el argumento: ese conocimiento exclusivo también es una jaula. La 53 vuelve al mismo personaje como 'muro demográfico' (les quedan entre cinco y quince años) y repite el argumento de la 45: sin juniors rompiendo cosas en DEV, ese contexto no se fabrica. La 55 lo convierte en producto: Conduct es 'una máquina para reconstruir conocimiento que antes vivía en personas' ('alguien escribió esa rutina de precios, sabía exactamente por qué, y se fue')."
     },
     {
       "grupo": "Lo que funciona en la demo miente en producción",
@@ -1170,6 +1209,15 @@
       ],
       "nivel": "muy alto — mismos ejemplos con dos semanas de distancia",
       "detalle": "La 52 y la 54 hacen la misma concesión con los mismos ejemplos: leer un dump y saber dónde mirar, averiguar si una corrección aplica (la matriz de aplicabilidad 'que resultó ser un reporte'). La 54 lo cita casi textual ('five years ago I'd have sworn the applicability analysis was pure judgement, and it turned out to be a report') y avanza: lo que queda es la parte donde la especificación está mal, y se sostiene aprendiendo lo que nadie te pide."
+    },
+    {
+      "grupo": "La nota de seguridad 9.9 que entra en horas",
+      "ediciones": [
+        52,
+        56
+      ],
+      "nivel": "medio — misma escena, distinto argumento",
+      "detalle": "La 52 usa la nota 9.9 del Patch Day para mostrar qué se automatizó (el análisis de aplicabilidad) y qué queda (la firma). La 56 vuelve a la misma urgencia ('una 9.9 entra en horas') para mostrar que el canal de parches es el vector que nadie cuestiona."
     }
   ]
 }

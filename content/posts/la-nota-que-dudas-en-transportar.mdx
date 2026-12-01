@@ -1,0 +1,77 @@
+---
+title: "La nota que dudás en transportar"
+date: "2026-12-01"
+description: "Tres noticias de SAP en seis días. La que te toca esta semana no es la que titularon todos."
+source: "linkedin"
+category: "Enterprise & AI Survival"
+---
+
+Arranquemos por lo que pasó, rápido, porque lo importante viene después.
+
+El jueves pasado, Der Spiegel publicó que unos hackers obtuvieron tokens de autenticación de empleados de SAP y los usaron para copiar y alterar código fuente en GitHub. El viernes SAP confirmó la "actividad sospechosa" y las medidas de contención. Lo rastrean internamente como Project Granite. Reemplazaron las claves de firma. Dicen no tener evidencia de acceso a datos de clientes.
+
+El mismo jueves, Bloomberg reportó que SAP prepara un recorte de al menos 10.000 puestos.
+
+El día anterior, Bloomberg había contado otra: un empleado de SAP habría pasado material confidencial de Conduct, un partner, a un competidor en Berlín. SAP se enteró en octubre por una denuncia interna. El partner se enteró en noviembre.
+
+Sin relación entre sí. Y no hace falta que la tengan.
+
+## Primero el número, que es el dato menos útil
+
+Casi todos arrancaron por el 10.000. Es más del 9% de una plantilla de 110.000, el foco está en producto, ingeniería y ventas, a todos los departamentos les pidieron proponer ahorros, y la cifra no está cerrada porque faltan las negociaciones laborales. SAP dice que no hay decisiones tomadas.
+
+Ahora, el contexto: en 2024 SAP ya sacó unos 10.000 puestos, y la plantilla total quedó prácticamente igual. Salieron unos, entraron otros. A eso se le llama reestructuración y no despidos porque lo que cambia es la mezcla, no el total.
+
+Tu puesto se puede ir mientras la empresa sigue contratando. Es un consuelo técnicamente correcto.
+
+Lo que sí es nuevo está en una línea de la que casi nadie habló: ingeniería aparece nombrada entre los focos principales. No solo ventas y back office. Ingeniería. La gente que mantiene el código que corre tu facturación.
+
+Sí, suena cerca para todos los que tenemos uno de esos títulos que antes valían algo. Guardá eso.
+
+## La decisión que tenés sobre el escritorio
+
+Acá está lo que me dejó pensando, de forma algo conspiranoica.
+
+Llega una nota de seguridad. Para aplicarla transportás código de SAP a tu sistema productivo. Eso lo hiciste mil veces sin pensarlo, porque "¿y si el código que me manda SAP viene adulterado con algo malicioso?" nunca fue una pregunta. Era un axioma.
+
+Los atacantes alteraron código fuente en GitHub. SAP reemplazó las claves de firma, que es exactamente la mitigación correcta para esto, y no hay ninguna indicación pública de que una nota haya sido comprometida. Quiero ser claro con eso antes de seguir.
+
+Pero mirá la forma del problema.
+
+¿Cuál es el único paquete de código que todo el ecosistema aplica rápido, salteando la cola de aprobaciones, sin pedir una segunda lectura? La nota de seguridad. Una 9.9 entra en horas, y pedir revisarla línea por línea sería visto como irresponsable.
+
+Esa urgencia nos costó veinte años construirla y está bien que exista. También es, exactamente, la propiedad que un atacante querría. El canal de parches es el vector ideal justamente porque es el único que nadie cuestiona. Es como dudar de la receta que te mandó el médico (ok, otra vez con las conspiraciones).
+
+Y ahí tenés el nudo del asunto: la respuesta correcta a un proveedor con el pipeline tocado es aplicar los parches más rápido, no más lento. Las dos cosas son ciertas al mismo tiempo. No se resuelve desde tu silla.
+
+## Por qué esto no se puede esquivar
+
+El calendario del que todo el mundo hablaba hace un año, incluso más que del Autonomous Enterprise: ECC termina mantenimiento mainstream el 31 de diciembre de 2027. Mantenimiento extendido con 2% de recargo hasta fin de 2030. Y después la transition option, que no se compra antes de 2028, corre de 2031 a 2033, y SAP ya la extendió hasta 2035.
+
+La letra chica de esa última: tenés que completar una migración a HANA y sostener una suscripción continua a RISE. No es una prórroga de ECC. Es ECC adentro de la nube privada de SAP.
+
+Mirá las opciones. Extendido hasta 2030: dependés de que SAP te mande parches. Transition option: tu sistema corre en su infraestructura. RISE directo: lo mismo. Un tercero tipo Rimini: perdés las notas y que Dios te ayude (o alguna superinteligencia, si tenés suerte).
+
+Ninguna te da más autonomía. Todas te piden entregar más, y una de las cosas que entregás es tu cadena de suministro de software completa.
+
+## Lo que me queda de esta semana de noticias "relevantes"
+
+El negocio cloud viene fuerte y la arquitectura de seguridad que publicaron este año es trabajo serio. SAP está apostando bien sus cartas para evolucionar acorde a lo que el mercado espera, comprando empresas relevantes y sosteniendo su estrategia.
+
+Ir contracorriente quedándote en ECC es una especie de suicidio asistido. Quedarte sin soporte en 2030 es peor que cualquier cosa de la semana pasada, y en los tres años que faltan van a pasar muchas "cositas".
+
+Y sobre Conduct: la denuncia no es contra ellos, son la parte perjudicada. Si sos partner del ecosistema, lo que debería incomodarte no es su producto, que es muy bueno. Es el mes de silencio de SAP. No se entiende.
+
+Al irse a RISE, jamás escuché a nadie preguntar por la seguridad interna del proveedor. Ni cuánta gente de ingeniería va a quedar manteniendo tu release en 2029. Ni qué garantía de integridad tiene el código que vas a transportar a productivo cada mes durante la próxima década.
+
+No se preguntaba ni se cuestionaba porque durante veinte años la respuesta se daba por sentada. Era un supuesto tan de fondo que ni figuraba en la planilla de riesgos.
+
+> Concentrar riesgo no está mal. Concentrarlo sin medirlo sí.
+
+## Dos preguntas
+
+La próxima nota de seguridad que transportes a productivo: ¿qué te hace confiar en ese código? No el proceso. El código.
+
+Y si la respuesta honesta es "nunca lo pensé", ¿en qué otra cosa estás confiando por costumbre?
+
+Pablo

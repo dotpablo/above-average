@@ -1,0 +1,57 @@
+---
+title: "Siempre hay una pestaña de Copilot abierta"
+date: "2026-11-24"
+description: "El sesenta por ciento de las empresas con SAP ya resolvió su estrategia de IA. Lo hizo pegando datos en Copilot."
+source: "linkedin"
+category: "Enterprise & AI Survival"
+---
+
+El sesenta por ciento de las empresas con SAP ya resolvió su estrategia de IA. Lo hizo pegando datos en Copilot.
+
+El número sale de una encuesta que hizo Precisely con ASUG. Vale aclarar de entrada que Precisely la pagó, la escribió y vende herramientas de calidad de datos, y que la encuesta cerró en abril. Tomalo como una dirección, no como una medición.
+
+> Microsoft Copilot: 60 %. SAP Joule: 26 %. Hasta ChatGPT le gana a Joule, con 27 %.
+
+Nadie en IT aprobó eso. No hubo revisiones de seguridad, ni pruebas de concepto, ni comités. Copilot ya venía en la licencia de Office, alguien tenía una planilla que no tenía ganas de leer, y esa fue toda la estrategia.
+
+## Tres capas de autorización y nadie en casa
+
+Por debajo, la arquitectura de SAP es buena de verdad. Un Agent Gateway, identidades de agentes en Cloud Identity Services y tres capas de autorización donde los permisos de un agente son la intersección entre su alcance y el del usuario, nunca la unión. Desde el punto de vista de seguridad es un trabajo sólido.
+
+El problema es que solo el 3 % de las empresas tiene procesos de IA automatizados de punta a punta.
+
+O sea que estamos construyendo una fortaleza para agentes que casi no existen en producción, y la IA que de verdad se usa no se parece en nada a eso.
+
+## La pestaña ya estaba abierta
+
+Ya viste cómo es. Alguien necesita convertir unos cientos de filas en tres viñetas antes de que termine el día. El reporte como corresponde tarda dos semanas en pedirse y la reunión es mañana. Hay una pestaña de Copilot abierta, porque siempre hay una pestaña de Copilot abierta. Entra el extracto, sale el resumen, va a la presentación, y la presentación le llega a alguien que va a citar uno de esos números en un comité el mes que viene.
+
+Sin gateway. Sin chequeo de roles. Sin logs de auditoría. Y nada en esa cadena fue irrazonable, que es lo que vale la pena masticar. Cada persona tomó una decisión local sensata, y el resultado es una cifra que circula por tu empresa sin ningún linaje.
+
+## Para qué limpiarlo si lo podés migrar
+
+Y se pone mejor. El mismo reporte muestra que la limpieza de datos maestros antes de migrar a S/4HANA viene bajando, y que una de cada siete empresas ni siquiera planea una limpieza aparte.
+
+Así que van a mudar toda su basura de datos vieja a S/4HANA y le van a tirar IA encima. Cualquiera que mantenga estos sistemas vivos sabe cómo termina eso. La IA va a contestar con total seguridad basándose en un maestro de proveedores que todavía dice "DO NOT USE - OLD VENDOR 2", para usar la frase de Binoy James en su Sunday roast, y un centro de costo de una empresa que murió en 2016.
+
+## 60 millones de dólares para averiguar qué hace tu propio código
+
+Hay un detalle en la misma encuesta que lo afila. La primera barrera para migrar ahora es manejar las customizaciones de ECC, con 53 %, nueve puntos más que hace un año. Trasladar la complejidad de los procesos subió once.
+
+La respuesta de SAP a eso no es una herramienta de SAP. En junio hizo una inversión estratégica en Conduct, una startup de Londres de 35 personas fundada por tres ex ingenieros de Palantir, como parte de una Serie A de 60 millones de dólares liderada por Index Ventures e ICONIQ, y la nombró partner estratégico de IA para la transformación a Cloud ERP. Lo que hace Conduct es leer tu código custom, tu configuración y tus dependencias, y descifrar qué hace de verdad el sistema.
+
+Es más amplio que un ejercicio de clean core, que es como la tiene archivada la mayoría. Se conecta a un entorno on-premise o RISE y lee en vivo, así que podés apuntarla a un dump, a un workflow o a un proceso de Signavio y preguntar qué está pasando ahí adentro. Le dediqué tiempo de verdad, así que descontá el entusiasmo como corresponde. Hace unas semanas pasé la misma nota de SAP por Joule y por Conduct, una al lado de la otra, solo para ver qué me devolvía cada una.
+
+Pensá en qué es ese producto. Es una máquina para reconstruir conocimiento que antes vivía en personas. Alguien escribió esa rutina de precios, sabía exactamente por qué, y se fue. Sesenta millones de dólares dicen que eso ya es un problema lo bastante grande como para armar una empresa alrededor.
+
+Pero fijate dónde se termina. Conduct puede reconstruir qué hace tu código custom. No te puede decir si el número que sale de ahí estuvo bien alguna vez.
+
+Que es lo que nadie pone en una slide de keynote. La persona más valiosa de tu equipo no es la que sabe conectar un agente. Es la que mira una tabla y te dice qué números mienten. Eso no se aprende con documentación. Se aprende arreglando cosas en producción.
+
+Dos preguntas para tu semana.
+
+¿Sabés de verdad qué se está pegando hoy en una ventana de chat en tu empresa? No lo que permite la política. Lo que pasa de verdad.
+
+Y cuando tu próxima migración se saltee la limpieza de datos, porque seamos honestos, probablemente lo haga, ¿quién se va a acordar de por qué ese número nunca estuvo bien?
+
+Pablo
